@@ -4,7 +4,7 @@
 Module
     gen_shared_file_command_executor.py
 Copyright
-    Copyright (C) 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     gen_shared_file is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -29,10 +29,10 @@ from gen_shared_file.infrastructure.command.icommand_definition import ICommandD
 from gen_shared_file.core.service.iservice import IService
 
 __author__ = 'Vladimir Roncevic'
-__copyright__ = '(C) 2026, https://vroncevic.github.io/gen_shared_file'
+__copyright__ = '(C) 2027, https://vroncevic.github.io/gen_shared_file'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/gen_shared_file/blob/dev/LICENSE'
-__version__ = '1.0.3'
+__version__ = '1.0.4'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
@@ -48,6 +48,7 @@ class GenSharedFileCommandExecutor:
                 | definition - The command CLI metadata definition.
             :methods:
                 | execute - Executes the subcommand.
+                | get_definition - Returns the command definition metadata.
                 | __str__ - Returns the GenSharedFileCommandExecutor as string representation.
     '''
 
@@ -72,6 +73,15 @@ class GenSharedFileCommandExecutor:
         return service.execute(params=params) if service.is_initialized() else {
             'returncode': 1, 'stdout': '', 'stderr': 'service not initialized'
         }
+
+    def get_definition(self) -> ICommandDefinition:
+        '''
+            Returns the command definition metadata.
+
+            :return: The command definition metadata.
+            :exceptions: None.
+        '''
+        return self.definition
 
     def __str__(self) -> str:
         '''

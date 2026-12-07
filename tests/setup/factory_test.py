@@ -32,4 +32,4 @@ class TestGenSharedFileBundleFactory(unittest.TestCase):
             GenSharedFileBundleFactory.create_bundle(options)
 
     def test_get_version(self) -> None:
-        self.assertEqual(GenSharedFileBundleFactory.get_version(), '1.0.3')
+        self.assertEqual(GenSharedFileBundleFactory.get_version(), '1.0.4')

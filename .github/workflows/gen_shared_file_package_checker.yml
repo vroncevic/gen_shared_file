@@ -1,17 +1,17 @@
 name: gen_shared_file_package_checker
 on:
   push:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - 'gen_shared_file/**'
       - 'tests/**'
-      - 'setup.py'
+      - 'pyproject.toml'
   pull_request:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - 'gen_shared_file/**'
       - 'tests/**'
-      - 'setup.py'
+      - 'pyproject.toml'
 jobs:
   build:
     runs-on: ubuntu-latest

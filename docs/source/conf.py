@@ -4,7 +4,7 @@
 Module
     gen_shared_file_run.py
 Copyright
-    Copyright (C) 2019 - 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2019 - 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     gen_shared_file is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -18,6 +18,7 @@ Copyright
 Info
     Defines properties for sphinx-doc.
 '''
+from __future__ import annotations
 
 import os
 import sys
@@ -27,10 +28,10 @@ from typing import Any, List, Dict, Tuple
 sys.path.insert(0, os.path.abspath('../../'))
 
 project: str = 'gen_shared_file'
-project_copyright: str = '2026, Vladimir Roncevic <elektron.ronca@gmail.com>'
+project_copyright: str = '2027, Vladimir Roncevic <elektron.ronca@gmail.com>'
 author: str = 'Vladimir Roncevic <elektron.ronca@gmail.com>'
-version: str = '1.0.2'
-release: str = 'https://github.com/vroncevic/gen_shared_file/releases'
+version: str = '1.0.4'
+release: str = '1.0.4'
 extensions: List[str] = [
     'sphinx.ext.autodoc', 'sphinx.ext.doctest',
     'sphinx.ext.coverage', 'sphinx.ext.viewcode',

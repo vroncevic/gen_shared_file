@@ -2,16 +2,13 @@ name: gen_shared_file_python_checker
 
 on:
   push:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - 'gen_shared_file/**/*.py'
-      - 'setup.py'
   pull_request:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - 'gen_shared_file/**/*.py'
-      - 'setup.py'
-
 permissions:
   contents: read
 
